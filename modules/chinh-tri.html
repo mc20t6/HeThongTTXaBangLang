@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính trị - Hệ thống chính trị | Toàn cảnh xã Bằng Lang</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="bg-light">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm mb-4">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <i class="bi bi-house-door-fill"></i> TOÀN CẢNH XÃ BẰNG LANG
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">
+                            <i class="bi bi-speedometer2"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="chinh-tri.html">
+                            <i class="bi bi-flag-fill"></i> Chính trị
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="kinh-te.html">
+                            <i class="bi bi-graph-up-arrow"></i> Kinh tế
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="van-hoa-xa-hoi.html">
+                            <i class="bi bi-people-fill"></i> Văn hóa - XH
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="quoc-phong-an-ninh.html">
+                            <i class="bi bi-shield-lock-fill"></i> QP-AN
+                        </a>
+                    </li>
+                </ul>
+                <div class="ms-auto">
+                    <a href="../index.html" class="btn btn-outline-light btn-sm">
+                        <i class="bi bi-arrow-left-circle"></i> Quay về
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container-fluid py-4">
+        <!-- Page Header -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <h3 class="text-primary mb-1">
+                    <i class="bi bi-flag-fill"></i> Hệ thống Chính trị
+                </h3>
+                <p class="text-muted small mb-0">Quản lý dữ liệu tổ chức Đảng, chính quyền và cải cách hành chính</p>
+            </div>
+            <div>
+                <button class="btn btn-primary btn-sm" onclick="window.location.href='../nhap-lieu.html'">
+                    <i class="bi bi-pencil-square"></i> Cập nhật dữ liệu
+                </button>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Tổ chức Đảng -->
+            <div class="col-md-6">
+                <div class="card shadow-sm border-0 h-100">
+                    <div class="card-header bg-white fw-bold border-start border-4 border-primary">
+                        <i class="bi bi-diagram-3-fill text-primary me-2"></i>
+                        1. Tổ chức Đảng
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Chỉ tiêu</th>
+                                        <th class="text-end">Giá trị</th>
+                                        <th class="text-center">Đơn vị</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Số chi bộ trực thuộc</td>
+                                        <td class="text-end">
+                                            <input type="number" class="form-control form-control-sm text-center fw-bold" value="12">
+                                        </td>
+                                        <td class="text-center"><span class="badge bg-light text-dark">chi bộ</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Tổng số đảng viên</td>
+                                        <td class="text-end">
+                                            <input type="number" class="form-control form-control-sm text-center fw-bold text-primary" value="250">
+                                        </td>
+                                        <td class="text-center"><span class="badge bg-light text-dark">người</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Đảng viên mới kết nạp (tháng)</td>
+                                        <td class="text-end">
+                                            <input type="number" class="form-control form-control-sm text-center fw-bold text-success" value="2">
+                                        </td>
+                                        <td class="text-center"><span class="badge bg-light text-dark">người</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Đảng viên chuyển đến</td>
+                                        <td class="text-end">
+                                            <input type="number" class="form-control form-control-sm text-center fw-bold" value="1">
+                                        </td>
+                                        <td class="text-center"><span class="badge bg-light text-dark">người</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Đảng viên chuyển đi</td>
+                                        <td class="text-end">
+                                            <input type="number" class="form-control form-control-sm text-center fw-bold" value="0">
+                                        </td>
+                                        <td class="text-center"><span class="badge bg-light text-dark">người</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <!-- Chart Preview -->
+                        <div class="mt-3 p-3 bg-light rounded">
+                            <h6 class="small text-muted mb-2">Xu hướng 6 tháng gần nhất</h6>
+                            <div class="d-flex justify-content-between align-items-end" style="height: 60px;">
+                                <div class="bg-primary" style="width: 15%; height: 70%;"></div>
+                                <div class="bg-primary" style="width: 15%; height: 75%;"></div>
+                                <div class="bg-primary" style="width: 15%; height: 80%;"></div>
+                                <div class="bg-primary" style="width: 15%; height: 85%;"></div>
+                                <div class="bg-primary" style="width: 15%; height: 90%;"></div>
+                                <div class="bg-primary" style="width: 15%; height: 100%;"></div>
+                            </div>
+                            <div class="d-flex justify-content-between mt-2">
+                                <small class="text-muted">T9</small>
+                                <small class="text-muted">T10</small>
+                                <small class="text-muted">T11</small>
+                                <small class="text-muted">T12</small>
+                                <small class="text-muted">T1</small>
+                                <small class="text-muted fw-bold">T2</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chính quyền & CCHC -->
+            <div class="col-md-6">
+                <div class="card shadow-sm border-0 h-100">
+                    <div class="card-header bg-white fw-bold border-start border-4 border-success">
+                        <i class="bi bi-building text-success me-2"></i>
+                        2. Chính quyền - Cải cách hành chính
+                    </div>
+                    <div class="card-body">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <i class="bi bi-file-earmark-text text-primary me-2"></i>
+                                    <strong>Hồ sơ TTHC tiếp nhận</strong>
+                                </div>
+                                <span class="badge bg-primary rounded-pill fs-6">45</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <i class="bi bi-check-circle text-success me-2"></i>
+                                    <strong>Giải quyết đúng hạn</strong>
+                                </div>
+                                <span class="badge bg-success rounded-pill fs-6">44</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <i class="bi bi-percent text-warning me-2"></i>
+                                    <strong>Tỷ lệ đúng hạn (%)</strong>
+                                </div>
+                                <span class="badge bg-success rounded-pill fs-6">97.8%</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <i class="bi bi-clock-history text-danger me-2"></i>
+                                    <strong>Giải quyết quá hạn</strong>
+                                </div>
+                                <span class="badge bg-danger rounded-pill fs-6">1</span>
+                            </li>
+                        </ul>
+
+                        <!-- Progress Bar -->
+                        <div class="mt-4">
+                            <h6 class="small text-muted mb-2">Tiến độ giải quyết hồ sơ</h6>
+                            <div class="progress" style="height: 25px;">
+                                <div class="progress-bar bg-success" role="progressbar" style="width: 97.8%" aria-valuenow="97.8" aria-valuemin="0" aria-valuemax="100">
+                                    <strong>97.8%</strong>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between mt-2">
+                                <small class="text-muted">Mục tiêu: ≥ 95%</small>
+                                <small class="text-success"><i class="bi bi-check-circle-fill"></i> Đạt yêu cầu</small>
+                            </div>
+                        </div>
+
+                        <!-- Additional Info -->
+                        <div class="mt-4 p-3 bg-light rounded">
+                            <h6 class="small mb-2">
+                                <i class="bi bi-info-circle text-info me-2"></i>
+                                Thông tin bổ sung
+                            </h6>
+                            <ul class="small mb-0 ps-3">
+                                <li>Thời gian giải quyết trung bình: <strong>3.2 ngày</strong></li>
+                                <li>Số hồ sơ trả kết quả qua bưu điện: <strong>38 hồ sơ</strong></li>
+                                <li>Mức độ hài lòng: <strong>4.7/5 ⭐</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistics Summary -->
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white">
+                        <h6 class="mb-0">
+                            <i class="bi bi-bar-chart-fill text-primary me-2"></i>
+                            Thống kê tổng quan
+                        </h6>
+                    </div>
+                    <div class="card-body">
+                        <div class="row g-3">
+                            <div class="col-md-3">
+                                <div class="text-center p-3 bg-primary bg-opacity-10 rounded">
+                                    <div class="h2 text-primary mb-0">12</div>
+                                    <div class="small text-muted">Chi bộ</div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="text-center p-3 bg-success bg-opacity-10 rounded">
+                                    <div class="h2 text-success mb-0">250</div>
+                                    <div class="small text-muted">Đảng viên</div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="text-center p-3 bg-warning bg-opacity-10 rounded">
+                                    <div class="h2 text-warning mb-0">45</div>
+                                    <div class="small text-muted">Hồ sơ TTHC</div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="text-center p-3 bg-info bg-opacity-10 rounded">
+                                    <div class="h2 text-info mb-0">97.8%</div>
+                                    <div class="small text-muted">Tỷ lệ đúng hạn</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top mt-5 py-3">
+        <div class="container-fluid text-center">
+            <p class="text-muted small mb-0">
+                © 2026 Hệ thống dữ liệu số xã Bằng Lang
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Auto-calculate percentage
+        document.querySelectorAll('input[type="number"]').forEach(input => {
+            input.addEventListener('change', function() {
+                console.log('Value updated:', this.value);
+                // Add calculation logic here
+            });
+        });
+    </script>
+</body>
+</html>

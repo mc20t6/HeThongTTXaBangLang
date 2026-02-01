@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cập nhật số liệu - Xã Bằng Lang</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-light">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm mb-4">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-house-door-fill"></i> TOÀN CẢNH XÃ BẰNG LANG
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-speedometer2"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="nhap-lieu.html">
+                            <i class="bi bi-pencil-square"></i> Nhập liệu
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-person-circle"></i> Admin
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-11">
+                <!-- Page Header -->
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div>
+                        <h4 class="mb-1">
+                            <i class="bi bi-pencil-square text-primary"></i> Cập nhật số liệu định kỳ
+                        </h4>
+                        <p class="text-muted small mb-0">Nhập dữ liệu thống kê các lĩnh vực theo tháng</p>
+                    </div>
+                    <div class="text-end">
+                        <div class="badge bg-success">
+                            <i class="bi bi-calendar-check"></i> Kỳ báo cáo: Tháng 2/2026
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Input Form Card -->
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white border-bottom">
+                        <h6 class="mb-0 text-primary">
+                            <i class="bi bi-gear-fill"></i> Cấu hình nhập liệu
+                        </h6>
+                    </div>
+                    <div class="card-body p-4">
+                        <!-- Configuration Row -->
+                        <div class="row g-3 mb-4 pb-4 border-bottom">
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">
+                                    <i class="bi bi-1-circle-fill text-primary"></i> Chọn Lĩnh vực
+                                </label>
+                                <select class="form-select form-select-lg" id="linhVucSelect" onchange="renderChiTieu()">
+                                    <option value="">-- Chọn lĩnh vực cần nhập --</option>
+                                    <option value="chinh-tri">I. Chính trị - Hệ thống chính trị</option>
+                                    <option value="kinh-te">II. Kinh tế</option>
+                                    <option value="van-hoa">III. Văn hóa - Xã hội</option>
+                                    <option value="an-ninh">IV. Quốc phòng - An ninh</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label fw-bold">
+                                    <i class="bi bi-2-circle-fill text-success"></i> Thời gian cập nhật
+                                </label>
+                                <input type="month" class="form-control form-control-lg" id="thoiGian" value="2026-02">
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label fw-bold">
+                                    <i class="bi bi-3-circle-fill text-warning"></i> Đơn vị
+                                </label>
+                                <select class="form-select form-select-lg" id="donVi">
+                                    <option value="Toàn xã">Toàn xã</option>
+                                    <option value="Thôn A">Thôn A</option>
+                                    <option value="Thôn B">Thôn B</option>
+                                    <option value="Thôn C">Thôn C</option>
+                                    <option value="Thôn D">Thôn D</option>
+                                </select>
+                            </div>
+                            <div class="col-md-2">
+                                <label class="form-label fw-bold">
+                                    <i class="bi bi-arrow-clockwise"></i> Kế thừa dữ liệu
+                                </label>
+                                <div class="form-check form-switch mt-2">
+                                    <input class="form-check-input" type="checkbox" id="keThua" checked>
+                                    <label class="form-check-label small" for="keThua">
+                                        Tháng trước
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Data Entry Form -->
+                        <div id="formNhapLieu" class="mb-4">
+                            <div class="alert alert-info text-center">
+                                <i class="bi bi-info-circle"></i> 
+                                Vui lòng chọn lĩnh vực ở trên để bắt đầu nhập số liệu.
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                            <div class="text-muted small">
+                                <i class="bi bi-shield-check"></i> Dữ liệu được mã hóa và lưu trữ an toàn
+                            </div>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-secondary" onclick="resetForm()">
+                                    <i class="bi bi-x-circle"></i> Hủy bỏ
+                                </button>
+                                <button class="btn btn-outline-primary" onclick="saveAsDraft()">
+                                    <i class="bi bi-save"></i> Lưu nháp
+                                </button>
+                                <button class="btn btn-primary px-5" onclick="saveData()">
+                                    <i class="bi bi-cloud-arrow-up"></i> Lưu & Gửi dữ liệu
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- History Section -->
+                <div class="card shadow-sm border-0 mt-4">
+                    <div class="card-header bg-white">
+                        <h6 class="mb-0">
+                            <i class="bi bi-clock-history"></i> Lịch sử cập nhật gần đây
+                        </h6>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-hover mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Thời gian</th>
+                                        <th>Lĩnh vực</th>
+                                        <th>Đơn vị</th>
+                                        <th>Người nhập</th>
+                                        <th>Trạng thái</th>
+                                        <th>Hành động</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>01/02/2026 14:30</td>
+                                        <td><span class="badge bg-primary">Chính trị</span></td>
+                                        <td>Toàn xã</td>
+                                        <td>Nguyễn Văn A</td>
+                                        <td><span class="badge bg-success">Đã duyệt</span></td>
+                                        <td>
+                                            <button class="btn btn-sm btn-outline-primary">
+                                                <i class="bi bi-eye"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>31/01/2026 16:45</td>
+                                        <td><span class="badge bg-success">Kinh tế</span></td>
+                                        <td>Toàn xã</td>
+                                        <td>Trần Thị B</td>
+                                        <td><span class="badge bg-warning">Chờ duyệt</span></td>
+                                        <td>
+                                            <button class="btn btn-sm btn-outline-primary">
+                                                <i class="bi bi-eye"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-5 py-4 bg-white border-top">
+        <div class="container text-center">
+            <p class="text-muted small mb-0">
+                © 2026 Hệ thống dữ liệu số xã Bằng Lang. Phát triển bởi Phòng CNTT-TT.
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Danh sách chỉ tiêu theo lĩnh vực
+        const dataConfig = {
+            'chinh-tri': [
+                { label: 'Số chi bộ trực thuộc', unit: 'chi bộ', defaultValue: 12 },
+                { label: 'Tổng số đảng viên', unit: 'người', defaultValue: 250 },
+                { label: 'Đảng viên mới kết nạp', unit: 'người', defaultValue: 0 },
+                { label: 'Đảng viên chuyển đến', unit: 'người', defaultValue: 0 },
+                { label: 'Đảng viên chuyển đi', unit: 'người', defaultValue: 0 },
+                { label: 'Hồ sơ TTHC tiếp nhận', unit: 'hồ sơ', defaultValue: 0 },
+                { label: 'Hồ sơ giải quyết đúng hạn', unit: 'hồ sơ', defaultValue: 0 },
+                { label: 'Tỷ lệ hồ sơ đúng hạn', unit: '%', defaultValue: 100 }
+            ],
+            'kinh-te': [
+                { label: 'Diện tích gieo trồng lúa', unit: 'ha', defaultValue: 0 },
+                { label: 'Diện tích cây công nghiệp', unit: 'ha', defaultValue: 0 },
+                { label: 'Sản lượng lương thực', unit: 'tấn', defaultValue: 0 },
+                { label: 'Tổng đàn gia súc', unit: 'con', defaultValue: 0 },
+                { label: 'Diện tích rừng trồng mới', unit: 'ha', defaultValue: 0 },
+                { label: 'Thu ngân sách địa bàn', unit: 'VNĐ', defaultValue: 0 },
+                { label: 'Chi ngân sách xã', unit: 'VNĐ', defaultValue: 0 },
+                { label: 'Số hộ kinh doanh mới', unit: 'hộ', defaultValue: 0 }
+            ],
+            'van-hoa': [
+                { label: 'Tổng số hộ nghèo', unit: 'hộ', defaultValue: 0 },
+                { label: 'Hộ cận nghèo', unit: 'hộ', defaultValue: 0 },
+                { label: 'Hộ thoát nghèo trong kỳ', unit: 'hộ', defaultValue: 0 },
+                { label: 'Tỷ lệ tham gia BHYT', unit: '%', defaultValue: 0 },
+                { label: 'Tổng số học sinh', unit: 'học sinh', defaultValue: 0 },
+                { label: 'Tỷ lệ học sinh đến lớp', unit: '%', defaultValue: 0 },
+                { label: 'Số sự kiện văn hóa tổ chức', unit: 'sự kiện', defaultValue: 0 },
+                { label: 'Số câu lạc bộ văn hóa', unit: 'câu lạc bộ', defaultValue: 0 }
+            ],
+            'an-ninh': [
+                { label: 'Số vụ vi phạm ANTT', unit: 'vụ', defaultValue: 0 },
+                { label: 'Vụ được giải quyết', unit: 'vụ', defaultValue: 0 },
+                { label: 'Tai nạn giao thông', unit: 'vụ', defaultValue: 0 },
+                { label: 'Số người bị thương', unit: 'người', defaultValue: 0 },
+                { label: 'Số người tử vong', unit: 'người', defaultValue: 0 },
+                { label: 'Cháy nổ', unit: 'vụ', defaultValue: 0 },
+                { label: 'Số dân quân tự vệ', unit: 'người', defaultValue: 0 },
+                { label: 'Số buổi huấn luyện', unit: 'buổi', defaultValue: 0 }
+            ]
+        };
+
+        // Render form nhập liệu dựa trên lĩnh vực
+        function renderChiTieu() {
+            const lv = document.getElementById('linhVucSelect').value;
+            const container = document.getElementById('formNhapLieu');
+            
+            if (!lv) {
+                container.innerHTML = `
+                    <div class="alert alert-info text-center">
+                        <i class="bi bi-info-circle"></i> 
+                        Vui lòng chọn lĩnh vực để bắt đầu nhập số liệu.
+                    </div>
+                `;
+                return;
+            }
+
+            const config = dataConfig[lv];
+            const keThua = document.getElementById('keThua').checked;
+            
+            let html = `
+                <div class="alert alert-success mb-3">
+                    <i class="bi bi-check-circle"></i> 
+                    Đang nhập liệu cho <strong>${document.getElementById('linhVucSelect').selectedOptions[0].text}</strong>
+                </div>
+                <div class="row g-3">
+            `;
+
+            config.forEach((item, index) => {
+                const value = keThua ? item.defaultValue : '';
+                html += `
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card border">
+                            <div class="card-body">
+                                <label class="form-label small text-muted mb-1">
+                                    ${index + 1}. ${item.label}
+                                </label>
+                                <div class="input-group">
+                                    <input type="number" 
+                                           class="form-control form-control-lg text-primary fw-bold" 
+                                           placeholder="Nhập giá trị" 
+                                           value="${value}"
+                                           step="0.01">
+                                    <span class="input-group-text">${item.unit}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            html += `</div>`;
+            container.innerHTML = html;
+        }
+
+        // Lưu dữ liệu
+        function saveData() {
+            const linhVuc = document.getElementById('linhVucSelect').value;
+            const thoiGian = document.getElementById('thoiGian').value;
+            const donVi = document.getElementById('donVi').value;
+
+            if (!linhVuc) {
+                alert('Vui lòng chọn lĩnh vực trước khi lưu!');
+                return;
+            }
+
+            // Simulate saving
+            const loadingBtn = event.currentTarget;
+            const originalText = loadingBtn.innerHTML;
+            loadingBtn.disabled = true;
+            loadingBtn.innerHTML = '<i class="bi bi-hourglass-split spinner-border spinner-border-sm"></i> Đang lưu...';
+
+            setTimeout(() => {
+                loadingBtn.innerHTML = originalText;
+                loadingBtn.disabled = false;
+                
+                alert(`✓ Đã lưu dữ liệu thành công!\n\nLĩnh vực: ${document.getElementById('linhVucSelect').selectedOptions[0].text}\nThời gian: ${thoiGian}\nĐơn vị: ${donVi}\n\nHệ thống đã tự động lưu lịch sử thay đổi.`);
+            }, 1500);
+        }
+
+        // Lưu nháp
+        function saveAsDraft() {
+            alert('Dữ liệu đã được lưu nháp. Bạn có thể tiếp tục chỉnh sửa sau.');
+        }
+
+        // Reset form
+        function resetForm() {
+            if (confirm('Bạn có chắc muốn xóa toàn bộ dữ liệu đã nhập?')) {
+                document.getElementById('linhVucSelect').value = '';
+                renderChiTieu();
+            }
+        }
+
+        // Tự động kế thừa khi bật/tắt
+        document.getElementById('keThua').addEventListener('change', renderChiTieu);
+    </script>
+</body>
+</html>

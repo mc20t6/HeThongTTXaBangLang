@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinh tế | TOÀN CẢNH XÃ BẰNG LANG</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="bg-light">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm mb-4">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <i class="bi bi-house-door-fill"></i> TOÀN CẢNH XÃ BẰNG LANG
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">
+                            <i class="bi bi-speedometer2"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="chinh-tri.html">
+                            <i class="bi bi-flag-fill"></i> Chính trị
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="kinh-te.html">
+                            <i class="bi bi-graph-up-arrow"></i> Kinh tế
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="van-hoa-xa-hoi.html">
+                            <i class="bi bi-people-fill"></i> Văn hóa - XH
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="quoc-phong-an-ninh.html">
+                            <i class="bi bi-shield-lock-fill"></i> QP-AN
+                        </a>
+                    </li>
+                </ul>
+                <div class="ms-auto">
+                    <a href="../index.html" class="btn btn-outline-light btn-sm">
+                        <i class="bi bi-arrow-left-circle"></i> Quay về
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container-fluid py-4">
+        <!-- Page Header -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <h3 class="text-success mb-1">
+                    <i class="bi bi-graph-up-arrow"></i> Kinh tế địa phương
+                </h3>
+                <p class="text-muted small mb-0">Quản lý dữ liệu sản xuất, kinh doanh và tài chính ngân sách</p>
+            </div>
+            <div>
+                <button class="btn btn-success btn-sm" onclick="window.location.href='../nhap-lieu.html'">
+                    <i class="bi bi-pencil-square"></i> Cập nhật dữ liệu
+                </button>
+            </div>
+        </div>
+
+        <!-- Sản xuất Nông - Lâm - Ngư nghiệp -->
+        <div class="card shadow-sm border-0 mb-4">
+            <div class="card-header bg-white border-start border-4 border-success">
+                <h6 class="mb-0 fw-bold">
+                    <i class="bi bi-tree text-success me-2"></i>
+                    Sản xuất Nông - Lâm - Ngư nghiệp
+                </h6>
+            </div>
+            <div class="card-body">
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <div class="card border">
+                            <div class="card-body">
+                                <label class="small text-muted mb-2">
+                                    <i class="bi bi-stars me-1"></i> Diện tích gieo trồng lúa (ha)
+                                </label>
+                                <input type="number" class="form-control form-control-lg text-success fw-bold" 
+                                       placeholder="Ví dụ: 250" value="250">
+                                <small class="text-muted">Cập nhật: 01/02/2026</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border">
+                            <div class="card-body">
+                                <label class="small text-muted mb-2">
+                                    <i class="bi bi-flower1 me-1"></i> Diện tích cây công nghiệp (ha)
+                                </label>
+                                <input type="number" class="form-control form-control-lg text-success fw-bold" 
+                                       placeholder="Ví dụ: 80" value="80">
+                                <small class="text-muted">Cập nhật: 01/02/2026</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border">
+                            <div class="card-body">
+                                <label class="small text-muted mb-2">
+                                    <i class="bi bi-basket me-1"></i> Sản lượng lương thực (tấn)
+                                </label>
+                                <input type="number" class="form-control form-control-lg text-success fw-bold" 
+                                       placeholder="Ví dụ: 1200" value="1200">
+                                <small class="text-muted">Cập nhật: 01/02/2026</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border">
+                            <div class="card-body">
+                                <label class="small text-muted mb-2">
+                                    <i class="bi bi-distribute-vertical me-1"></i> Tổng đàn gia súc (con)
+                                </label>
+                                <input type="number" class="form-control form-control-lg text-success fw-bold" 
+                                       placeholder="Ví dụ: 850" value="850">
+                                <small class="text-muted">Cập nhật: 01/02/2026</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border">
+                            <div class="card-body">
+                                <label class="small text-muted mb-2">
+                                    <i class="bi bi-egg me-1"></i> Tổng đàn gia cầm (con)
+                                </label>
+                                <input type="number" class="form-control form-control-lg text-success fw-bold" 
+                                       placeholder="Ví dụ: 3500" value="3500">
+                                <small class="text-muted">Cập nhật: 01/02/2026</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border">
+                            <div class="card-body">
+                                <label class="small text-muted mb-2">
+                                    <i class="bi bi-tree-fill me-1"></i> Diện tích rừng trồng mới (ha)
+                                </label>
+                                <input type="number" class="form-control form-control-lg text-success fw-bold" 
+                                       placeholder="Ví dụ: 15" value="15">
+                                <small class="text-muted">Cập nhật: 01/02/2026</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tài chính - Ngân sách -->
+        <div class="row g-4">
+            <div class="col-md-12">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white border-start border-4 border-primary">
+                        <h6 class="mb-0 fw-bold">
+                            <i class="bi bi-currency-dollar text-primary me-2"></i>
+                            Tài chính - Ngân sách
+                        </h6>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Chỉ tiêu</th>
+                                        <th class="text-end">Kế hoạch năm (VNĐ)</th>
+                                        <th class="text-end">Thực hiện (VNĐ)</th>
+                                        <th class="text-center">Tỷ lệ (%)</th>
+                                        <th class="text-center">Trạng thái</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <i class="bi bi-arrow-down-circle text-success me-2"></i>
+                                            <strong>Thu ngân sách trên địa bàn</strong>
+                                        </td>
+                                        <td class="text-end">1,200,000,000</td>
+                                        <td class="text-end text-success fw-bold">850,000,000</td>
+                                        <td class="text-center">
+                                            <span class="badge bg-warning">70.8%</span>
+                                        </td>
+                                        <td class="text-center">
+                                            <span class="badge bg-success">Đạt</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <i class="bi bi-arrow-up-circle text-danger me-2"></i>
+                                            <strong>Chi ngân sách xã</strong>
+                                        </td>
+                                        <td class="text-end">1,100,000,000</td>
+                                        <td class="text-end text-danger fw-bold">780,000,000</td>
+                                        <td class="text-center">
+                                            <span class="badge bg-info">70.9%</span>
+                                        </td>
+                                        <td class="text-center">
+                                            <span class="badge bg-success">Đạt</span>
+                                        </td>
+                                    </tr>
+                                    <tr class="table-light">
+                                        <td colspan="2">
+                                            <i class="bi bi-wallet2 me-2"></i>
+                                            <strong>Số dư (Thu - Chi)</strong>
+                                        </td>
+                                        <td class="text-end text-primary fw-bold fs-5">70,000,000</td>
+                                        <td colspan="2" class="text-center">
+                                            <small class="text-muted">Dự kiến cuối năm: 100 triệu</small>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Progress Visualization -->
+                        <div class="p-4 bg-light">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h6 class="small text-muted mb-3">Tiến độ thu ngân sách</h6>
+                                    <div class="progress" style="height: 30px;">
+                                        <div class="progress-bar bg-success" style="width: 70.8%">
+                                            <strong>70.8%</strong>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-between mt-2">
+                                        <small class="text-muted">0</small>
+                                        <small class="text-muted">Mục tiêu: 100%</small>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6 class="small text-muted mb-3">Tiến độ chi ngân sách</h6>
+                                    <div class="progress" style="height: 30px;">
+                                        <div class="progress-bar bg-info" style="width: 70.9%">
+                                            <strong>70.9%</strong>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-between mt-2">
+                                        <small class="text-muted">0</small>
+                                        <small class="text-muted">Kế hoạch: 100%</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kinh doanh & Dịch vụ -->
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white">
+                        <h6 class="mb-0">
+                            <i class="bi bi-shop text-warning me-2"></i>
+                            Kinh doanh & Dịch vụ
+                        </h6>
+                    </div>
+                    <div class="card-body">
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <div class="text-center p-4 bg-warning bg-opacity-10 rounded">
+                                    <div class="h2 text-warning mb-0">24</div>
+                                    <div class="small text-muted">Hộ kinh doanh</div>
+                                    <small class="text-success">
+                                        <i class="bi bi-arrow-up"></i> +3 hộ mới
+                                    </small>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="text-center p-4 bg-info bg-opacity-10 rounded">
+                                    <div class="h2 text-info mb-0">8</div>
+                                    <div class="small text-muted">Doanh nghiệp</div>
+                                    <small class="text-success">
+                                        <i class="bi bi-arrow-up"></i> +1 DN mới
+                                    </small>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="text-center p-4 bg-success bg-opacity-10 rounded">
+                                    <div class="h2 text-success mb-0">156</div>
+                                    <div class="small text-muted">Việc làm tạo mới</div>
+                                    <small class="text-muted">Trong quý</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top mt-5 py-3">
+        <div class="container-fluid text-center">
+            <p class="text-muted small mb-0">
+                © 2026 Hệ thống dữ liệu số xã Bằng Lang
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
